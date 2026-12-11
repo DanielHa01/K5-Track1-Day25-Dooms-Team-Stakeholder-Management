@@ -3,17 +3,16 @@
 > Nộp kế hoạch 1 trang. Mỗi người chấm 1–5; nhóm so điểm và bàn chỗ lệch lớn nhất. Điểm từng người ở [phiếu nháp](../working/04-diem-ca-nhan.md).
 
 ## Hiện trạng
-
-Hà Phan Đại Dương và Lê Quang Linh hiện chưa chấm. Các số dưới đây là tạm tính từ hai phiếu đã có (thứ tự: Lê Quân Bảo, Vương Quang Thắng); cập nhật lại điểm từng người, trung bình và khoảng sau khi hai thành viên còn lại chấm.
+Cả bốn thành viên tự chấm. Thứ tự điểm: Hà Phan Đại Dương, Lê Quân Bảo, Lê Quang Linh, Vương Quang Thắng.
 
 | Khía cạnh | Điểm từng người | Điểm trung bình | Thấp – cao | Ghi chú / bằng chứng |
 | --- | --- | ---: | --- | --- |
-| Chất lượng AI | 2, 2 | 2,0 | 2–2 | Agent chưa chạy trên báo cáo thật; chưa có bộ báo cáo đối chiếu nên mục tiêu chính xác ≥95% vẫn là giả thuyết ([Bài 2](02-pitch-raci.md)). |
-| Tiến độ | 3, 4 | 3,5 | 3–4 | Bài 1–3 xong đúng mốc lab (commit TV1–TV3). Nhưng phạm vi, nguồn dữ liệu và người kiểm duyệt chưa được thủ trưởng chốt; thái độ của 6 stakeholder ở [Bài 1](01-stakeholder.md) mới là dự đoán, chưa xác minh trực tiếp. |
-| Tinh thần team | 3, 3 | 3,0 | 3–3 | Bàn giao Bài 1 → 2 → 3 trơn tru, có góp ý rà chéo. Phân công mới chốt miệng; TEAM.md thiếu thông tin TV4 đến cuối buổi. |
-| Tốc độ ra sản phẩm | 2, 2 | 2,0 | 2–2 | Chưa có bản chạy thử cho người dùng; chưa có đầu mối vận hành chuyên trách để kết nối nguồn ([Bài 3](03-ai-team.md): vai trò "có/thiếu"). |
+| Chất lượng AI | 2, 2, 2, 2 | 2,0 | 2–2 | Agent chưa chạy trên báo cáo thật; chưa có bộ báo cáo đối chiếu nên mục tiêu chính xác ≥95% vẫn là giả thuyết ([Bài 2](02-pitch-raci.md)). |
+| Tiến độ | 3, 3, 4, 4 | 3,5 | 3–4 | Bài 1–3 xong đúng mốc lab (commit TV1–TV3), nhưng phạm vi, nguồn dữ liệu và người duyệt dự án chưa chốt. Dương (PM) và Bảo chấm 3 theo mốc dự án; Linh (thiết kế AI) và Thắng chấm 4 theo phần việc lab hoàn thành đúng hạn. |
+| Tinh thần team | 3, 3, 3, 3 | 3,0 | 3–3 | Bàn giao Bài 1 → 2 → 3 trơn tru, có góp ý rà chéo. Phân công mới chốt miệng; TEAM.md thiếu thông tin TV4 đến cuối buổi. |
+| Tốc độ ra sản phẩm | 2, 2, 2, 2 | 2,0 | 2–2 | Chưa có bản chạy thử cho người dùng; chưa có đầu mối vận hành chuyên trách để kết nối nguồn ([Bài 3](03-ai-team.md): vai trò "có/thiếu"). |
 
-**Chỗ điểm lệch nhiều nhất và điều nhóm rút ra (tạm tính trên hai phiếu):** Lệch nhiều nhất ở **Tiến độ (3–4)**. Thắng chấm 4 vì nhìn mốc bài lab đều đúng hạn. Bảo chấm 3 vì nhìn mốc dự án: chưa có quyết định nào của thủ trưởng và chưa có nguồn được an toàn thông tin cho phép. Nhóm thống nhất từ nay đo tiến độ bằng **mốc dự án** (quyết định duyệt, nguồn được phép, báo cáo thử đầu tiên), không đo bằng số tài liệu đã viết. Chất lượng AI và tốc độ cùng thấp (2,0) và không lệch trong hai phiếu này; kết luận này có thể thay đổi khi Dương và Linh chấm.
+**Chỗ điểm lệch nhiều nhất và điều nhóm rút ra:** Lệch nhiều nhất ở **Tiến độ (3–4)**. Dương (PM) và Bảo chấm 3 theo mốc dự án còn chờ duyệt; Thắng chấm 4 theo mốc bài lab hoàn thành đúng hạn; Linh (thiết kế AI) chấm 4 theo phần việc Bài 3 hoàn thành đúng hạn. Nhóm thống nhất từ nay đo tiến độ bằng **mốc dự án** (quyết định duyệt, nguồn được phép, báo cáo thử đầu tiên), không chỉ bằng số tài liệu đã viết. Chất lượng AI và tốc độ cùng thấp (2,0), tinh thần team là 3,0.
 
 ## Kế hoạch 30 ngày
 
