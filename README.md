@@ -19,11 +19,11 @@
 
 | Thông tin | Nhóm điền |
 | --- | --- |
-| Tên nhóm | [điền] |
-| Dự án và việc AI hỗ trợ | [điền một câu] |
-| Người dùng trực tiếp và người có quyền quyết định | [điền] |
-| Giai đoạn hiện tại | [ý tưởng, thử nghiệm, đang dùng hoặc giai đoạn phù hợp] |
-| Vấn đề cần xử lý tiếp | [điền một quyết định, trở ngại hoặc khoảng trống đã quan sát] |
+| Tên nhóm | Dooms |
+| Dự án và việc AI hỗ trợ | AI Reporting Agent hỗ trợ thu thập, tổng hợp, phân tích, soạn nháp báo cáo ngày/tuần/tháng/chuyên đề, phát hiện thiếu/trùng/mâu thuẫn, cảnh báo nhiệm vụ chậm và tra cứu có truy xuất nguồn từ dữ liệu nội bộ. |
+| Người dùng trực tiếp và người có quyền quyết định | Thủ trưởng, trợ lý thủ trưởng, cán bộ tổng hợp và cán bộ chuyên môn. Đầu mối xin duyệt phạm vi và triển khai: thủ trưởng đơn vị; phân công kiểm duyệt và thẩm quyền được chốt trước thử nghiệm. AI không phê duyệt, ban hành hoặc quyết định thay con người. |
+| Giai đoạn hiện tại | Lập kế hoạch thử nghiệm nội bộ trong 2 tháng, có phân quyền và kiểm soát an toàn thông tin. |
+| Vấn đề cần xử lý tiếp | Chốt phạm vi, nguồn dữ liệu, người duyệt và cách đo các mục tiêu: giảm thời gian tổng hợp ≥50%, độ chính xác ≥95%, 100% báo cáo được con người kiểm duyệt, 0 sự cố rò rỉ dữ liệu; đo thời gian có tính cả kiểm tra/sửa và đối chiếu nội dung với nguồn. |
 | Thành viên và đóng góp | [Thông tin nhóm](TEAM.md) |
 
 Ghi số liệu đã đo kèm nguồn hoặc bối cảnh đo. Với điều chưa biết, ghi giả định và cách xác minh. Mở [hướng dẫn thực hành](docs/huong-dan-thuc-hanh.md) để làm từng bước và dùng [bài mẫu xuyên suốt](docs/vi-du-xuyen-suot.md) khi cần xem một đầu ra đã điền.

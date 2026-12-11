@@ -4,4 +4,4 @@ Trong 5 phút, mỗi người chấm 1–5 cho cả bốn khía cạnh. Sau đó
 
 | Thành viên | Chất lượng AI | Tiến độ | Tinh thần team | Tốc độ ra sản phẩm | Ghi chú |
 | --- | --- | --- | --- | --- | --- |
-| [điền] | [1–5] | [1–5] | [1–5] | [1–5] | [điền] |
+| Hà Phan Đại Dương · 2A202604119 | Chưa chấm | Chưa chấm | Chưa chấm | Chưa chấm | Cần tự đánh giá theo kết quả kiểm thử, mốc tiến độ, phối hợp và thời gian đưa bản sửa vào sử dụng. |
