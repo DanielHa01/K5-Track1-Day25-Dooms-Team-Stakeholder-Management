@@ -31,7 +31,7 @@ Mỗi thành viên thêm một mục theo mẫu sau.
 ### HaPhanDaiDuong-2A202604119
 
 - Công việc đã làm và phần bài phụ trách: xác định 6 nhóm stakeholder, lập ma trận ảnh hưởng–quan tâm và chiến lược làm việc cho AI Reporting Agent; viết pitch 3 câu cho trợ lý thủ trưởng; rà yêu cầu Bài 2, xác định cần hoàn thiện stakeholder chính, pitch, phản biện và phân vai RACI trước khi chốt.
-- Bằng chứng đóng góp, chẳng hạn tên file hoặc link commit: [Bài 1](report/team/01-stakeholder.md), [pitch cá nhân](report/working/02-pitch-ca-nhan.md), bảng bối cảnh dự án trong [README.md](README.md).
+- Bằng chứng đóng góp, chẳng hạn tên file hoặc link commit: [Bài 1](report/team/01-stakeholder.md), [danh sách stakeholder cá nhân và rà Bài 1](report/working/01-stakeholder-ca-nhan.md), [pitch cá nhân](report/working/02-pitch-ca-nhan.md), bảng bối cảnh dự án trong [README.md](README.md).
 - Điều đã học hoặc cách áp dụng vào dự án: quản lý stakeholder theo quyền quyết định, tác động công việc và yêu cầu sử dụng; gắn mỗi mối lo với việc làm, đầu mối và thời điểm; đo hiệu quả có tính công kiểm sửa; duy trì con người chịu trách nhiệm kiểm duyệt, ban hành và quyết định điều hành.
 
 ### LeQuanBao-2A202603888
@@ -43,7 +43,7 @@ Mỗi thành viên thêm một mục theo mẫu sau.
 ### LeQuangLinh-2A202603583
 
 - Công việc đã làm và phần bài phụ trách: phụ trách Bài 3 (Thiết kế AI team); chốt mô hình kết hợp cho giai đoạn pilot, sơ đồ quan hệ và vai trò hiện tại/6 tháng; phân loại team theo Team Topologies và thứ tự bổ sung ba vị trí. Viết pitch cá nhân cho bộ phận CNTT/vận hành.
-- Bằng chứng đóng góp, chẳng hạn tên file hoặc link commit: [Bài 3](report/team/03-ai-team.md), [pitch cá nhân](report/working/02-pitch-ca-nhan.md).
+- Bằng chứng đóng góp, chẳng hạn tên file hoặc link commit: [Bài 3](report/team/03-ai-team.md), [danh sách stakeholder cá nhân và rà Bài 4](report/working/01-stakeholder-ca-nhan.md), [pitch cá nhân](report/working/02-pitch-ca-nhan.md).
 - Điều đã học hoặc cách áp dụng vào dự án: chọn kiến trúc theo giai đoạn pilot thay vì theo quy mô team trừu tượng; team cốt lõi cần sở hữu luồng giá trị, còn nền tảng và bảo mật phải có quan hệ hỗ trợ rõ ràng; vai trò và quy trình an toàn không thể bị bỏ trong bước kết nối nguồn hoặc xin dùng chính thức.
 
 ### VuongQuangThang-2A202603855
