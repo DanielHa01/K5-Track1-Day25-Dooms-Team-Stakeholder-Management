@@ -11,7 +11,7 @@
 | ---: | --- | --- | --- | --- |
 | 1 | Hà Phan Đại Dương | 2A202604119 | Trưởng nhóm / PM | Quản lý stakeholder; lập ma trận và kế hoạch làm việc; chốt phạm vi, mục tiêu và điều kiện thử nghiệm; rà pitch, phản biện và RACI; tổng hợp bài nộp. |
 | 2 | Lê Quân Bảo | 2A202603888 | Phụ trách Pitch & RACI | Soạn Bài 2 (stakeholder chính, pitch, phản biện, RACI); viết pitch cá nhân; góp ý Bài 1; rà Bài 3. |
-| 3 | [điền — TV3] | [điền] | Phụ trách thiết kế AI team | Soạn Bài 3; rà Bài 4. |
+| 3 | Lê Quang Linh| 2A202603583 | Phụ trách thiết kế AI team | Soạn Bài 3; rà Bài 4. |
 | 4 | [điền — TV4] | [điền] | Phụ trách Team Health & Growth | Soạn Bài 4; rà Bài 1 và định dạng bài nộp. |
 
 ## Sử dụng AI
@@ -38,3 +38,9 @@ Mỗi thành viên thêm một mục theo mẫu sau.
 - Công việc đã làm và phần bài phụ trách: phụ trách Bài 2 (Pitch & RACI); kiểm tra Bài 1 đã đủ để bàn giao; chọn thủ trưởng đơn vị làm stakeholder chính; soạn pitch, phản biện và RACI 6 dòng; viết pitch cá nhân cho bộ phận an toàn thông tin. Rà chéo Bài 3 sau khi Bài 3 hoàn thành.
 - Bằng chứng đóng góp, chẳng hạn tên file hoặc link commit: [Bài 2](report/team/02-pitch-raci.md), [pitch cá nhân](report/working/02-pitch-ca-nhan.md), [danh sách stakeholder cá nhân](report/working/01-stakeholder-ca-nhan.md), [điểm Team Health](report/working/04-diem-ca-nhan.md).
 - Điều đã học hoặc cách áp dụng vào dự án: pitch đặt đề xuất ở câu đầu để thủ trưởng biết ngay cần quyết định gì; khi chưa có số liệu thì trình kế hoạch đo (mức gốc, cách tính, mục tiêu) thay vì hứa kết quả; trong RACI phải tách người chuẩn bị hồ sơ (R) khỏi người có thẩm quyền quyết định (A); với AI Reporting Agent, điều kiện tạm dừng cần được duyệt trước để người vận hành dừng ngay mà không phải chờ hỏi ý kiến.
+
+### LeQuangLinh-2A202603583
+
+- Công việc đã làm và phần bài phụ trách: phụ trách Bài 3 (Thiết kế AI team); chốt mô hình kết hợp cho giai đoạn pilot, sơ đồ quan hệ và vai trò hiện tại/6 tháng; phân loại team theo Team Topologies và thứ tự bổ sung ba vị trí. Viết pitch cá nhân cho bộ phận CNTT/vận hành.
+- Bằng chứng đóng góp, chẳng hạn tên file hoặc link commit: [Bài 3](report/team/03-ai-team.md), [pitch cá nhân](report/working/02-pitch-ca-nhan.md).
+- Điều đã học hoặc cách áp dụng vào dự án: chọn kiến trúc theo giai đoạn pilot thay vì theo quy mô team trừu tượng; team cốt lõi cần sở hữu luồng giá trị, còn nền tảng và bảo mật phải có quan hệ hỗ trợ rõ ràng; vai trò và quy trình an toàn không thể bị bỏ trong bước kết nối nguồn hoặc xin dùng chính thức.
