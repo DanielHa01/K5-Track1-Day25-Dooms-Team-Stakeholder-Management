@@ -27,17 +27,35 @@ Mẫu trên dùng Track1 và Day 25 theo khung lab hiện tại. Nếu đề xá
 | [Bài 3](report/team/03-ai-team.md) | 1 trang hoặc 1 slide gồm sơ đồ AI team và thứ tự bổ sung ba vị trí |
 | [Bài 4](report/team/04-team-health-growth.md) | 1 trang Team Health & Growth Plan cho 30 ngày |
 
-## Nộp trên LMS và gửi sản phẩm trong buổi
+## Cấu trúc bài nộp
+
+Mọi sản phẩm phải nằm trong repo. Nếu làm bài bằng ảnh hoặc slide, đặt file trong `report/team/`, đặt tên theo số bài (ví dụ `01-stakeholder.png`, `03-ai-team.pdf`) và chèn link vào file `.md` của bài đó.
+
+```text
+.
+├── TEAM.md
+└── report/
+    └── team/
+        ├── 01-stakeholder.md
+        ├── 02-pitch-raci.md
+        ├── 03-ai-team.md
+        ├── 04-team-health-growth.md
+        └── (ảnh hoặc slide đi kèm, nếu có)
+```
+
+## Nộp trên GitHub và LMS
 
 1. Trưởng nhóm kiểm tra đủ file, đẩy commit cuối lên fork, kiểm tra quyền truy cập của TA và gửi link repo chung cho các thành viên.
-2. Dán link đó vào **Lab Submission của Day 25** trước hạn. Nếu LMS yêu cầu từng học viên nộp, mỗi người tự dán **cùng link fork của trưởng nhóm**.
-3. TA chấm commit cuối đã đẩy lên GitHub trước hạn. Dùng giờ hiển thị trên LMS hoặc thông báo của key coach. Theo quy ước chung, nếu key coach không thông báo hạn khác trong vòng 48 giờ sau lab, hạn mặc định là **23:59 ngày làm lab, giờ Việt Nam (UTC+7)**. Bài nộp muộn bị trừ điểm theo quy định của lớp.
-4. Theo PDF học viên, gửi file hoặc ảnh chụp của nhóm vào nhóm chat trước khi kết thúc buổi. Không cần trình bày.
+2. **Mỗi cá nhân** tự dán **cùng link fork của trưởng nhóm** vào **Lab Submission của Day 25** trên LMS trước hạn.
+3. Hạn mặc định là **23:59 ngày làm lab, giờ Việt Nam (UTC+7)**. Key coach có thể gia hạn tối đa 48 giờ. Bài nộp muộn bị trừ điểm theo quy định của lớp.
+4. TA chấm commit cuối đã đẩy lên GitHub trước hạn. Không cần trình bày.
 
 ## Checklist
 
 - [ ] Trưởng nhóm đã fork repo và đặt tên theo mã lớp, số track, số ngày và tên nhóm.
 - [ ] `TEAM.md` có đủ họ tên, MSSV, vai trò, phân công và đóng góp của từng người.
 - [ ] Repo có đủ bốn bài, đúng định dạng và giới hạn.
+- [ ] Ảnh hoặc slide (nếu có) đã nằm trong `report/team/` và có link từ file bài tương ứng.
+- [ ] Không có `.env`, API key hoặc dữ liệu nhạy cảm trong repo.
 - [ ] TA mở được link và commit cuối đã được đẩy trước hạn.
-- [ ] Đã nộp link fork của trưởng nhóm trên LMS và gửi file hoặc ảnh vào nhóm chat trong buổi.
+- [ ] Mỗi cá nhân đã tự nộp link fork của trưởng nhóm trên LMS.

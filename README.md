@@ -2,7 +2,7 @@
 
 **Lab K5 về quản lý stakeholder và tổ chức đội ngũ AI.** Nhóm sử dụng dự án của mình để xác định ai quyết định, ai dùng sản phẩm, ai chịu trách nhiệm khi AI gặp sự cố và team cần bổ sung vai trò nào.
 
-> Theo PDF học viên, nhóm nộp **file hoặc ảnh chụp vào nhóm chat của team trước khi kết thúc buổi**. Buổi này không yêu cầu trình bày. Quy cách từng bài có trong bảng bên dưới.
+> Nhóm commit **mọi file hoặc ảnh sản phẩm vào repo trên GitHub**, sau đó **mỗi cá nhân nộp link repo trên LMS**. Buổi này không yêu cầu trình bày. Quy cách từng bài có trong bảng bên dưới.
 
 **Hình thức: bài nhóm.** Trưởng nhóm fork repo đề bài về GitHub và dùng fork đó cho cả nhóm. Điền đầy đủ thành viên và phần việc trong [TEAM.md](TEAM.md).
 
@@ -60,7 +60,7 @@ Setup lúc **11:00 trưa, giờ Việt Nam (UTC+7)**. Bốn bài chính chạy t
 
 ## Nộp link GitHub trên LMS
 
-Trưởng nhóm đặt tên fork theo mẫu `K5-<Level/Lop>-Track1-DAY25-<TenNhom>-Team-Stakeholder-Management`, rồi đẩy bài lên GitHub trước hạn. Dùng link fork đó cho **Lab Submission của Day 25**. Nếu LMS yêu cầu mỗi thành viên nộp, tất cả cùng dùng link repo của nhóm. [Mẫu link và hướng dẫn nộp](SUBMISSION.md#nộp-trên-lms-và-gửi-sản-phẩm-trong-buổi)
+Trưởng nhóm đặt tên fork theo mẫu `K5-<Level/Lop>-Track1-DAY25-<TenNhom>-Team-Stakeholder-Management`, rồi đẩy bài lên GitHub. **Mỗi cá nhân** tự dán link fork đó vào **Lab Submission của Day 25** trước **23:59 ngày làm lab, giờ Việt Nam (UTC+7)**; key coach có thể gia hạn tối đa 48 giờ. [Mẫu link và hướng dẫn nộp](SUBMISSION.md#nộp-trên-github-và-lms)
 
 ## Trước khi gửi
 
@@ -68,5 +68,6 @@ Trưởng nhóm đặt tên fork theo mẫu `K5-<Level/Lop>-Track1-DAY25-<TenNho
 - [ ] Bài 2 có mối lo, pitch vừa giới hạn, phản biện và hai dòng RACI bắt buộc.
 - [ ] Bài 3 có sơ đồ, khoảng trống vai trò và thứ tự ba vị trí.
 - [ ] Bài 4 có bốn điểm Team Health và kế hoạch 30 ngày gói trong một trang.
-- [ ] Đã gửi đủ file hoặc ảnh vào nhóm chat trước khi kết thúc buổi.
-- [ ] Đã điền đầy đủ TEAM.md, đẩy commit cuối và nộp link fork của trưởng nhóm trên LMS trước hạn.
+- [ ] Mọi file hoặc ảnh sản phẩm đã nằm trong repo.
+- [ ] Đã điền đầy đủ TEAM.md và đẩy commit cuối.
+- [ ] Mỗi cá nhân đã tự nộp link fork của trưởng nhóm trên LMS trước hạn.

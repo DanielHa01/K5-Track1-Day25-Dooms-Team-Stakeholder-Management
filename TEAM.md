@@ -12,6 +12,14 @@
 | 1 | [điền] | [điền] | Trưởng nhóm | [điền] |
 | 2 | [điền] | [điền] | [điền] | [điền] |
 
+## Sử dụng AI
+
+Khai báo theo [quy tắc dùng AI](RULES.md#sử-dụng-ai). Nếu không dùng, ghi "Không dùng".
+
+| Công cụ | Dùng vào việc gì | Nhóm đã kiểm tra thế nào |
+| --- | --- | --- |
+| [điền] | [điền] | [điền] |
+
 ## INDIVIDUAL · Đóng góp cá nhân
 
 Mỗi thành viên thêm một mục theo mẫu sau.

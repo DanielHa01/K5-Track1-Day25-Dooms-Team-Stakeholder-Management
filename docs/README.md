@@ -15,4 +15,6 @@ PDF học viên *Con người trong dự án AI: từ stakeholder đến cách t
 | 20–26 | Pitch kết luận trước, phản biện và quy tắc RACI |
 | 30, 33 | Mô hình tổ chức và Team Topologies |
 | 38–39 | Team Health và Competency Framework |
-| 43–47, 50 | Bốn bài thực hành, sản phẩm, thang điểm và cách nộp |
+| 43–47, 50 | Bốn bài thực hành, sản phẩm và thang điểm |
+
+Cách nộp bài của lab theo [SUBMISSION.md](../SUBMISSION.md) (GitHub và LMS), thay cho hướng dẫn gửi nhóm chat trong slide.

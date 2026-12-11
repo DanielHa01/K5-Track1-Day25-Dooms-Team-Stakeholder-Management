@@ -1,6 +1,6 @@
 # Thang điểm · Day 25
 
-Slide 43 và 50 quy định tổng điểm của từng bài. Bảng điểm thành phần dưới đây là **đề xuất để chấm nhất quán**, cần coach xác nhận trước khi áp dụng. Tổng điểm tối đa là **100 điểm**, gồm 90 điểm cho bốn sản phẩm nhóm và 10 điểm tham gia, đóng góp trong buổi. Lab này chưa có mục bonus.
+Slide 43 và 50 quy định tổng điểm của từng bài. Bảng điểm thành phần dưới đây được **áp dụng khi chấm**. Tổng điểm tối đa là **100 điểm**, gồm 90 điểm cho bốn sản phẩm nhóm và 10 điểm tham gia, đóng góp trong buổi. Lab này chưa có mục bonus.
 
 | Hạng mục | Điểm tối đa | Nơi xem bằng chứng |
 | --- | ---: | --- |

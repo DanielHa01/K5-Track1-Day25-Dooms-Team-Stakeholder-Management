@@ -16,7 +16,7 @@ Ghi một câu về dự án: sản phẩm làm gì, ai dùng hằng ngày, giai
 
 1. Xếp từng người vào [ma trận](../report/team/01-stakeholder.md). Ảnh hưởng cao nếu họ có quyền duyệt/dừng, nắm nguồn lực, có tiếng nói với người quyết định hoặc có thể làm dự án chậm. Quan tâm cao nếu công việc, trách nhiệm, vị trí hay khối lượng việc của họ bị ảnh hưởng hoặc họ chủ động hỏi dự án.
 2. Ghi thái độ: ủng hộ, trung lập, thận trọng hoặc phản đối. Viết họ được gì và mất gì nếu dự án thành công.
-3. Xác định Top 2 Champion (ủng hộ và có ảnh hưởng), Top 2 người thận trọng hoặc Blocker (có ảnh hưởng và phản đối). Nếu thực tế chưa xác định đủ, ghi rõ chưa xác định, không tự đặt người.
+3. Xác định Top 2 Champion (ủng hộ và có ảnh hưởng), Top 2 người thận trọng hoặc Blocker (Blocker là người có ảnh hưởng đang phản đối). Nếu thực tế chưa xác định đủ, ghi rõ chưa xác định, không tự đặt người.
 4. Với từng người quan trọng, nêu mối lo, hành động tiếp theo và thời điểm. Quản lý chặt: cùng quyết định; giữ hài lòng: báo ngắn ở các mốc; thông tin đầy đủ: cập nhật và lấy phản hồi; theo dõi: thông báo chung và xem lại định kỳ.
 
 **Ví dụ slide:** trợ lý thủ trưởng là người dùng và chịu trách nhiệm về báo cáo, có thể thuộc nhóm quản lý chặt và thận trọng vì lo agent bỏ sót. Hành động: mời trợ lý định nghĩa mục bắt buộc và chấm bộ test trong tuần này. Đây là ví dụ, cần thay bằng stakeholder của nhóm.

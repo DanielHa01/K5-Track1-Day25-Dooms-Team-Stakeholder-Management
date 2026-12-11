@@ -14,7 +14,7 @@ Lịch dưới đây bắt đầu **setup lúc 11:00 trưa, giờ Việt Nam (UT
 | 12:15–12:20 | CP4 · Cá nhân chấm điểm bốn khía cạnh. | Mỗi người có đủ bốn điểm từ 1–5. |
 | 12:20–12:30 | CP4 · Nhóm so điểm và chọn ưu tiên. | Có điểm tổng hợp, chỗ lệch lớn nhất và việc cần ưu tiên. |
 | 12:30–12:35 | CP4 · Viết kế hoạch 30 ngày. | Kế hoạch một trang. |
-| 12:35–12:45 | Tổng kết. Trưởng nhóm soát bốn bài, TEAM.md và chuẩn bị file hoặc ảnh gửi nhóm chat. | Repo và sản phẩm gửi trong buổi đã được rà soát. |
+| 12:35–12:45 | Tổng kết. Trưởng nhóm soát bốn bài và TEAM.md, commit đủ file hoặc ảnh rồi push; mỗi cá nhân nộp link repo nhóm trên LMS. | Sản phẩm đã nằm trong repo và link đã sẵn sàng để chấm. |
 
 Hạn nộp link trên LMS theo [hướng dẫn nộp bài](SUBMISSION.md).
 

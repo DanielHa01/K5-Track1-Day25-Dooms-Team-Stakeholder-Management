@@ -8,10 +8,10 @@ Ví dụ phát triển từ tình huống trong slide. Vai trò, thái độ, đ
 
 | Ảnh hưởng | Quan tâm thấp | Quan tâm cao |
 | --- | --- | --- |
-| Cao | Bảo mật (thận trọng), IT (thận trọng) | Thủ trưởng (ủng hộ), trưởng phòng hành chính (ủng hộ), trợ lý (thận trọng) |
+| Cao | Thủ trưởng (ủng hộ), bảo mật (thận trọng), IT (thận trọng) | Trưởng phòng hành chính (ủng hộ), trợ lý (thận trọng) |
 | Thấp | Đơn vị chưa tham gia thử (trung lập) | Cán bộ gửi báo cáo (trung lập) |
 
-Trong ví dụ, thủ trưởng có quyền duyệt. Trưởng phòng hành chính có quyền bố trí người hỗ trợ. Trợ lý tác động trực tiếp đến việc dùng hay dừng thử nghiệm. Bảo mật và IT có quyền chặn triển khai nhưng ít dùng sản phẩm hằng ngày.
+Trong ví dụ, thủ trưởng có quyền duyệt nhưng chỉ theo dõi kết quả nên thuộc nhóm giữ hài lòng. Chức vụ cao nhất không có nghĩa là thuộc nhóm quản lý chặt. Trợ lý dùng sản phẩm hằng ngày, chịu trách nhiệm về báo cáo trình và tác động trực tiếp đến việc dùng hay dừng thử nghiệm. Trưởng phòng hành chính có quyền bố trí người hỗ trợ và có khối lượng việc bị ảnh hưởng. Bảo mật và IT có quyền chặn triển khai nhưng ít dùng sản phẩm hằng ngày.
 
 | Người ưu tiên | Được / mất | Mối lo | Hành động và mốc |
 | --- | --- | --- | --- |
