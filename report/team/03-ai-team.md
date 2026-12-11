@@ -25,7 +25,7 @@ flowchart LR
     Review --> Exec
 
     Security["Bộ phận an toàn thông tin<br/>Platform/enabling · hỗ trợ"] --> Ops
-    Security --> Stop["Tạm dừng · kiên cố 0 rò rỉ"]
+    Security --> Stop["Tạm dừng · mục tiêu 0 rò rỉ"]
     Stop --> Exec
 
     Infra["Đội CNTT/vận hành<br/>Nền tảng · hỗ trợ"] --> Ops
